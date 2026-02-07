@@ -1,0 +1,62 @@
+*{
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.top-head{
+  background-color: rgb(3, 3, 117);
+  color: white;
+  padding: 5px;
+}
+.head{
+  background-color: rgb(5, 5, 206);
+  color: white;
+  padding: 10px;
+}
+.sub-head{
+  background-color: rgb(57, 57, 253);
+  color: white;
+  padding: 7px;
+}
+.textarea{
+  background-color: rgb(79, 131, 252);
+}
+#textbox{
+  width: 60%;
+  height: 200px;
+  margin: 15px 10px;
+ text-align: left;
+ padding: 10px;
+ border: none;
+ border-radius: 10px;
+}
+#textbox:focus {
+  outline: none;
+}
+.filechoose, .count{
+  background-color: rgb(79, 131, 252);
+ 
+}
+.filechoose input{
+ border: dashed white ;
+ padding: 10px;
+ margin-bottom: 10px;
+}
+.count button{
+   
+ background-color: blue;
+ border: none;
+ padding: 5px 10px;
+ margin: 10px;
+ color: white;
+ border-radius: 5px;
+}
+.emt-1{
+  background-color: rgb(101, 154, 246);
+  height: 20px;
+}
+.emt-2{
+  background-color: rgb(155, 186, 240);
+  height: 20px;
+}
